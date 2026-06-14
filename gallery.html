@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeStay | The Visual Portfolio Matrix</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="preloader"><div class="loader-logo">LuxeStay</div></div>
+    <nav class="navbar scrolled"><a href="index.html" class="nav-logo">LUXE<span>STAY</span></a></nav>
+
+    <header class="app-view-hero" style="background-image: url('https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=1920&q=80');">
+        <div class="app-view-hero-content"><h1>The Visual Gallery</h1></div>
+    </header>
+
+    <main style="padding: 80px 0;">
+        <div class="gallery-grid">
+            <div class="gallery-item glass-card" data-lightbox><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=600&q=80" alt="Resort Front"></div>
+            <div class="gallery-item glass-card" data-lightbox><img src="https://images.unsplash.com/photo-1582719508461-905c673771fd?auto=format&fit=crop&w=600&q=80" alt="Lounge Interior"></div>
+            <div class="gallery-item glass-card" data-lightbox><img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=600&q=80" alt="Infinity Pool Landscape"></div>
+            <div class="gallery-item glass-card" data-lightbox><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=600&q=80" alt="Fine Dining Presentation"></div>
+        </div>
+    </main>
+
+    <div id="lightboxOverlay" class="lightbox-overlay">
+        <div class="lightbox-content-wrapper">
+            <span id="lightboxClose" class="lightbox-close-btn">&times;</span>
+            <img id="lightboxImage" src="" alt="Enlarged Visual Image">
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

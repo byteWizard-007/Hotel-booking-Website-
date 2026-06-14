@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeStay | Secure Transaction Entry Portal</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="preloader"><div class="loader-logo">LuxeStay</div></div>
+    <nav class="navbar scrolled"><a href="index.html" class="nav-logo">LUXE<span>STAY</span></a></nav>
+
+    <main style="max-width:900px; margin: 140px auto 80px auto; padding: 0 20px;">
+        <div class="glass-card transactional-form-card">
+            <h2 style="font-family:var(--font-serif); font-size:2.2rem; margin-bottom:30px; text-align:center;">Secure Reservation Booking</h2>
+            
+            <form id="contactForm"> <h3 style="margin-bottom:20px; color:var(--gold);">1. Personal Information</h3>
+                <div class="form-row-split">
+                    <div class="form-control-block">
+                        <label>Full Name</label>
+                        <input type="text" placeholder="John Doe" required>
+                        <span class="validation-error-msg">Name input required</span>
+                    </div>
+                    <div class="form-control-block">
+                        <label>Email Address</label>
+                        <input type="email" placeholder="john@luxury.com" required>
+                        <span class="validation-error-msg">Valid email mapping required</span>
+                    </div>
+                </div>
+
+                <h3 style="margin-bottom:20px; color:var(--gold); margin-top:20px;">2. Stay Logistics</h3>
+                <div class="form-row-split">
+                    <div class="form-control-block">
+                        <label>Select Suite Selection Tier</label>
+                        <select required>
+                            <option>The Imperial Ocean Suite</option>
+                            <option>The Presidential Penthouse</option>
+                        </select>
+                    </div>
+                    <div class="form-control-block">
+                        <label>Special Instructions</label>
+                        <input type="text" placeholder="Dietary, airport pickup requests">
+                    </div>
+                </div>
+
+                <button type="submit" class="btn-premium" style="width:100%; margin-top:20px;">Process Secure Checkout</button>
+            </form>
+        </div>
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>

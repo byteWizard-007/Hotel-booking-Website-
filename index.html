@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LuxeStay | Premium Luxury Hotel & Resort Booking</title>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600&family=Playfair+Display:ital,wght@0,600;0,700;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div id="preloader"><div class="loader-logo">LuxeStay</div></div>
+    <button id="backToTop">↑</button>
+
+    <nav class="navbar">
+        <a href="index.html" class="nav-logo">LUXE<span>STAY</span></a>
+        <ul class="nav-links">
+            <li><a href="index.html" class="active">Home</a></li>
+            <li><a href="rooms.html">Rooms</a></li>
+            <li><a href="resorts.html">Resorts</a></li>
+            <li><a href="destinations.html">Destinations</a></li>
+            <li><a href="gallery.html">Gallery</a></li>
+            <li><a href="offers.html">Offers</a></li>
+            <li><a href="about.html">About</a></li>
+            <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <a href="booking.html" class="btn-premium" style="padding: 10px 24px;">Book Now</a>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-parallax-bg"></div>
+        <div class="floating-shapes">
+            <div class="shape" style="width: 80px; height: 80px; top: 15%; left: 10%;"></div>
+            <div class="shape" style="width: 120px; height: 120px; bottom: 20%; right: 8%; animation-delay: -5s;"></div>
+        </div>
+        <div class="hero-content reveal active">
+            <h1>Experience Luxury Beyond Expectations</h1>
+            <p>Book premium hotels, resorts and unforgettable stays around the world.</p>
+            <div class="hero-buttons">
+                <a href="booking.html" class="btn-premium">Book Your Stay</a>
+                <a href="resorts.html" class="btn-secondary">Explore Resorts</a>
+            </div>
+        </div>
+    </header>
+
+    <div class="search-booking-container">
+        <form class="booking-search-bar glass-card" action="rooms.html" method="GET">
+            <div class="input-group">
+                <label>Destination</label>
+                <select required>
+                    <option value="">Where are you heading?</option>
+                    <option>Maldives</option>
+                    <option>Dubai</option>
+                    <option>Bali</option>
+                    <option>Paris</option>
+                </select>
+            </div>
+            <div class="input-group">
+                <label>Check-In</label>
+                <input type="date" required>
+            </div>
+            <div class="input-group">
+                <label>Check-Out</label>
+                <input type="date" required>
+            </div>
+            <div class="input-group">
+                <label>Guests</label>
+                <select>
+                    <option>1 Adult</option>
+                    <option selected>2 Adults</option>
+                    <option>3 Adults</option>
+                </select>
+            </div>
+            <button type="submit" class="btn-premium">Search</button>
+        </form>
+    </div>
+
+    <main>
+        <section class="reveal">
+            <div class="section-header">
+                <h2>The Signature Suites</h2>
+                <p>Immerse yourself in spaces designed purely for relaxation and refined sophistication.</p>
+            </div>
+            <div class="rooms-grid">
+                <div class="room-card glass-card">
+                    <div class="room-image-wrapper">
+                        <img src="https://images.unsplash.com/photo-1618773928121-c32242e63f39?auto=format&fit=crop&w=600&q=80" alt="Imperial Suite">
+                    </div>
+                    <div class="room-details-content">
+                        <div class="room-meta">
+                            <span class="room-rating">★★★★★ 4.9</span>
+                            <div class="room-price">$1,250<span>/Night</span></div>
+                        </div>
+                        <h3>The Imperial Ocean Suite</h3>
+                        <div class="room-amenities-tags">
+                            <span class="amenity-tag">Private Pool</span>
+                            <span class="amenity-tag">Ocean View</span>
+                            <span class="amenity-tag">24/7 Butler</span>
+                        </div>
+                        <a href="room-details.html" class="btn-secondary" style="width:100%; text-align:center;">View Suite Details</a>
+                    </div>
+                </div>
+                </div>
+        </section>
+
+        <section class="features-section reveal">
+            <div class="section-header">
+                <h2>The LuxeStay Promise</h2>
+                <p>Uncompromising standards delivering memorable stays.</p>
+            </div>
+            <div class="features-grid">
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">👑</div>
+                    <h3>Luxury Experience</h3>
+                    <p>Curated personalization engineered to serve every individual whim flawlessly.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">🛡️</div>
+                    <h3>Best Price Guarantee</h3>
+                    <p>Unmatched elite value models guaranteed across our global premium ecosystems.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">📍</div>
+                    <h3>Premium Locations</h3>
+                    <p>Handpicked destinations itemized for spectacular horizons and cultural proximity.</p>
+                </div>
+                <div class="feature-card glass-card">
+                    <div class="feature-icon">✨</div>
+                    <h3>24/7 Elite Support</h3>
+                    <p>Dedicated worldwide concierge networks available to curate your journey anytime.</p>
+                </div>
+            </div>
+        </section>
+
+        <section class="reveal" style="padding: 100px 0 0 0;">
+            <div class="section-header">
+                <h2>Worldly Escapes</h2>
+                <p>Traverse across spectacular coordinates offering breathtaking views.</p>
+            </div>
+            <div class="destinations-grid">
+                <div class="destination-card glass-card">
+                    <img src="https://images.unsplash.com/photo-1514282401047-d79a71a590e8?auto=format&fit=crop&w=600&q=80" alt="Maldives">
+                    <div class="destination-overlay"><h3>Maldives</h3></div>
+                </div>
+                <div class="destination-card glass-card">
+                    <img src="https://images.unsplash.com/photo-1512453979798-5ea266f8880c?auto=format&fit=crop&w=600&q=80" alt="Dubai">
+                    <div class="destination-overlay"><h3>Dubai</h3></div>
+                </div>
+                <div class="destination-card glass-card">
+                    <img src="https://images.unsplash.com/photo-1537996194471-e657df975ab4?auto=format&fit=crop&w=600&q=80" alt="Bali">
+                    <div class="destination-overlay"><h3>Bali</h3></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="reveal">
+            <div class="section-header">
+                <h2>Our Sovereign Retreats</h2>
+            </div>
+            <div class="zigzag-row">
+                <div class="zigzag-image"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=800&q=80" alt="Resort Asset"></div>
+                <div class="zigzag-text">
+                    <h3>The Azure Sands Oasis</h3>
+                    <p>Nestled beautifully in pristine coastlines, our coastal layouts combine modern beach luxury with timeless architecture.</p>
+                    <br><a href="resorts.html" class="btn-premium">Explore Retreat</a>
+                </div>
+            </div>
+        </section>
+
+        <section class="reveal">
+            <div class="section-header">
+                <h2>Resort Luxuries</h2>
+            </div>
+            <div class="amenities-grid">
+                <div class="amenity-card glass-card">
+                    <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=500&q=80" alt="Pool">
+                    <div class="amenity-card-title">Infinity Pool</div>
+                </div>
+                <div class="amenity-card glass-card">
+                    <img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=500&q=80" alt="Spa">
+                    <div class="amenity-card-title">Spa & Wellness</div>
+                </div>
+            </div>
+        </section>
+
+        <section class="reveal">
+            <div class="section-header">
+                <h2>Captured Luxury</h2>
+            </div>
+            <div class="gallery-grid">
+                <div class="gallery-item glass-card" data-lightbox><img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=500&q=80" alt="Exterior"></div>
+                <div class="gallery-item glass-card" data-lightbox><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=500&q=80" alt="Interior"></div>
+            </div>
+        </section>
+
+        <section class="testimonials-section reveal">
+            <div class="testimonial-carousel-container">
+                <div class="testimonial-slide active">
+                    <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=150&q=80" class="testimonial-avatar" alt="User">
+                    <p class="testimonial-text">"LuxeStay redefines high-end booking. The seamless experience at their Maldivian villa surpassed every expectations."</p>
+                    <h4>Lady Victoria Sterling</h4>
+                </div>
+                <div class="testimonial-slide">
+                    <img src="https://images.unsplash.com/photo-1507003211169-0a1dd7228f2d?auto=format&fit=crop&w=150&q=80" class="testimonial-avatar" alt="User">
+                    <p class="testimonial-text">"Uncompromising support and majestic accommodations. LuxeStay is our exclusive partner for global corporate travels."</p>
+                    <h4>Sir Alexander Vance</h4>
+                </div>
+            </div>
+        </section>
+
+        <section class="reveal" style="padding: 100px 0 0 0;">
+            <div class="section-header">
+                <h2>Exclusive Privileges</h2>
+            </div>
+            <div class="offers-grid">
+                <div class="room-card glass-card">
+                    <div class="room-image-wrapper"><img src="https://images.unsplash.com/photo-1540555700478-4be289fbecef?auto=format&fit=crop&w=600&q=80" alt="Offer"></div>
+                    <div class="room-details-content">
+                        <h3>The Connoisseur Honeymoon Package</h3>
+                        <p style="color:var(--text-muted); margin-bottom:15px;">Champagne upon arrival, private sunset cruises, and tailored spa days.</p>
+                        <a href="offers.html" class="btn-premium">Claim Privilege</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="stats-strip reveal">
+            <div class="stat-metric-item"><span class="counter-number" data-target="500">0+</span><span class="stat-label">Hotels</span></div>
+            <div class="stat-metric-item"><span class="counter-number" data-target="100">0+</span><span class="stat-label">Resorts</span></div>
+            <div class="stat-metric-item"><span class="counter-number" data-target="50000">0+</span><span class="stat-label">Guests</span></div>
+            <div class="stat-metric-item"><span class="counter-number" data-target="98">0%</span><span class="stat-label">Satisfaction</span></div>
+        </section>
+
+        <section class="reveal">
+            <div class="zigzag-row">
+                <div class="zigzag-text">
+                    <h3>Legacy of Flawless Hospitality</h3>
+                    <p>Every check-in tells a story. From architectural wonders to bespoke dining setups, we treat hosting as a high fine art form.</p>
+                </div>
+                <div class="zigzag-image"><img src="https://images.unsplash.com/photo-1414235077428-338989a2e8c0?auto=format&fit=crop&w=800&q=80" alt="Gourmet Service"></div>
+            </div>
+        </section>
+
+        <section class="reveal">
+            <div class="section-header">
+                <h2>Curated Queries</h2>
+            </div>
+            <div class="faq-accordion-container">
+                <div class="accordion-item">
+                    <button class="accordion-header-trigger">What defines LuxeStay signature guarantees? <span class="icon-toggle">+</span></button>
+                    <div class="accordion-panel-content"><p>LuxeStay partners only with verified premium hotels that pass strict hospitality audits.</p></div>
+                </div>
+            </div>
+        </section>
+
+        <section class="call-to-action-banner reveal">
+            <h2>Your Dream Stay Awaites</h2>
+            <div class="hero-buttons">
+                <a href="booking.html" class="btn-premium">Book Your Stay</a>
+                <a href="contact.html" class="btn-secondary">Contact Us</a>
+            </div>
+        </section>
+    </main>
+
+    <div id="lightboxOverlay" class="lightbox-overlay">
+        <div class="lightbox-content-wrapper">
+            <span id="lightboxClose" class="lightbox-close-btn">&times;</span>
+            <img id="lightboxImage" src="" alt="Enlarged View">
+        </div>
+    </div>
+
+    <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3>LUXE<span>STAY</span></h3>
+                <p style="color: var(--text-muted);">Curators of unprecedented luxury global travel and fine resort accommodation booking systems.</p>
+            </div>
+            <div class="footer-column">
+                <h4>Discovery</h4>
+                <ul>
+                    <li><a href="rooms.html">Luxury Suites</a></li>
+                    <li><a href="destinations.html">Destinations</a></li>
+                    <li><a href="offers.html">Privileges</a></li>
+                </ul>
+            </div>
+            <div class="footer-column">
+                <h4>Concierge Desk</h4>
+                <p style="color: var(--text-muted); font-size:0.9rem;">
+                    Coimbatore, Tamil Nadu, India<br>
+                    Phone: +91 98765 43210<br>
+                    Email: reservations@luxestay.com
+                </p>
+            </div>
+        </div>
+        <div class="footer-bottom">&copy; 2026 LuxeStay Platform. Handcrafted Elegance. All Rights Reserved.</div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
